@@ -1,0 +1,207 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">すれっち</string>
+
+    <!-- Common -->
+    <string name="action_next">次へ</string>
+    <string name="action_back">戻る</string>
+    <string name="action_cancel">キャンセル</string>
+    <string name="action_save">保存</string>
+    <string name="cd_back">戻る</string>
+    <string name="cd_more">その他のオプション</string>
+    <string name="cd_settings">設定</string>
+    <string name="anonymous">名無し</string>
+
+    <!-- Setup -->
+    <string name="setup_welcome_chip">「すれっち」へようこそ！</string>
+    <string name="setup_welcome_title">すれ違いで、\nことばが旅をする</string>
+    <string name="setup_welcome_body">このアプリはインターネットなしで動きます。同じアプリを入れた人とすれ違うと、メッセージをそっと交換します。</string>
+    <string name="setup_relay_title">あなたの端末が、\nメッセージを運びます</string>
+    <string name="setup_relay_body">すれ違った人のメッセージを預かって運びます。次に誰かとすれ違うと、預かったメッセージがまた旅立っていきます。いつ届くかは分かりませんが、じわじわと広がっていきます。</string>
+    <string name="setup_public_title">つぶやきは公開されます</string>
+    <string name="setup_public_body">つぶやきに宛先はなく、誰でも読むことができます。見たくない投稿を運ぶこともありますが、その投稿者はいつでもブロックできます。</string>
+    <string name="setup_permissions_title">アクセスの許可</string>
+    <string name="setup_permissions_body">近くの人を見つけてメッセージを交換するために、BluetoothやWi-Fiを使います。以下の項目の許可をお願いします。</string>
+    <string name="perm_bluetooth">付近のデバイス（Bluetooth）</string>
+    <string name="perm_bluetooth_desc">近くの人を見つけて、つぶやきを交換します。</string>
+    <string name="perm_location">位置情報</string>
+    <string name="perm_location_desc">Android 11以前では、Bluetoothのスキャンに必要です。なお、位置情報を記録・送信することはありませんのでご安心ください。</string>
+    <string name="perm_notifications">通知</string>
+    <string name="perm_notifications_desc">返信が来たときや、あなたのつぶやきが誰かに届いたときにお知らせします。</string>
+    <string name="perm_grant">許可する</string>
+    <string name="perm_granted">許可済み</string>
+    <string name="perm_open_settings">設定を開く</string>
+    <string name="perm_required_hint">このアプリを使うには、Bluetoothの許可が必要です。</string>
+    <string name="setup_nickname_title">ニックネームを決めましょう</string>
+    <string name="setup_nickname_body">つぶやきと一緒に表示されます。あとから変更できます。</string>
+    <string name="nickname_label">ニックネーム</string>
+    <string name="nickname_counter">%1$d/%2$d</string>
+    <string name="setup_start">はじめる</string>
+
+    <!-- Home -->
+    <plurals name="status_nearby">
+        <item quantity="other">近くに%d人</item>
+    </plurals>
+    <string name="status_broadcasting">発信中</string>
+    <string name="status_receive_only">受信専用</string>
+    <string name="status_bluetooth_off">Bluetoothオフ</string>
+    <string name="status_starting">準備中…</string>
+    <string name="status_stopped">停止中</string>
+    <string name="banner_bluetooth_off">Bluetoothをオンにすると、メッセージを運べるようになります。</string>
+    <string name="action_enable_bluetooth">オンにする</string>
+    <string name="banner_permission_missing">Bluetoothへのアクセスがオフになっています。</string>
+    <string name="action_fix">許可する</string>
+    <string name="banner_location_off">Bluetoothのスキャンのため、位置情報サービスをオンにしてください（Android 11以前）。</string>
+    <string name="action_open_settings">設定</string>
+    <string name="banner_receive_only">この端末は発信に対応していません。ほかの人を見つけたときには、つぶやきを交換します。</string>
+    <plurals name="new_posts_banner">
+        <item quantity="other">新しいつぶやき %d件</item>
+    </plurals>
+    <string name="home_empty_title">まだつぶやきはありません</string>
+    <string name="home_empty_body">アプリを使っている人とすれ違うと、つぶやきが届きます。最初のひとことを書いてみませんか？</string>
+    <plurals name="card_hops">
+        <item quantity="other">%d人目で届いた</item>
+    </plurals>
+    <plurals name="card_replies">
+        <item quantity="other">返信 %d</item>
+    </plurals>
+    <plurals name="card_acks">
+        <item quantity="other">%d人が受け取り</item>
+    </plurals>
+    <string name="card_mine_spreading">発信中</string>
+    <string name="card_mine_ended">中継終了</string>
+    <string name="fab_post">つぶやく</string>
+
+    <!-- Compose -->
+    <string name="compose_title">つぶやく</string>
+    <string name="compose_hint">すれ違う誰かへ、ひとこと</string>
+    <string name="compose_send">送信</string>
+    <string name="compose_counter">%1$d/%2$d</string>
+    <string name="compose_note">つぶやきは公開され、すれ違った人の端末を通じて広がります。送信後に取り消すことはできません。</string>
+    <string name="compose_discard_title">このつぶやきを破棄しますか？</string>
+    <string name="compose_discard_confirm">破棄</string>
+
+    <!-- Detail -->
+    <string name="detail_title">つぶやき</string>
+    <string name="detail_received_at">この端末に届いた時刻：%s</string>
+    <string name="detail_spread_title">広がり</string>
+    <plurals name="detail_ack_count">
+        <item quantity="other">受け取った人 %d人以上</item>
+    </plurals>
+    <string name="detail_ack_none">まだ誰にも届いていません</string>
+    <string name="detail_first_arrival">最初に届いたのは%s</string>
+    <string name="detail_last_ack">最後の受け取り：%s</string>
+    <string name="detail_relay_active">%s まで中継されます</string>
+    <string name="detail_relay_ended">中継期間が終わりました。もう一度流すことができます。</string>
+    <string name="detail_menu_block">この投稿をしたユーザーをブロック</string>
+    <string name="block_dialog_title">ブロックしますか？</string>
+    <string name="block_dialog_message">この人の投稿は表示されなくなります。</string>
+    <string name="block_confirm">ブロック</string>
+    <string name="detail_repost">もう一度流す</string>
+    <string name="repost_dialog_title">もう一度流しますか？</string>
+    <string name="repost_dialog_message">同じ内容を、新しいつぶやきとして発信します。</string>
+    <string name="repost_done">もう一度流しました</string>
+    <string name="reply_hint">返信を書く</string>
+    <string name="reply_send">返信を送信</string>
+    <plurals name="replies_header">
+        <item quantity="other">返信 %d件</item>
+    </plurals>
+    <string name="replies_empty">まだ返信はありません</string>
+    <string name="reply_status_pending">まだ届いていません</string>
+    <string name="detail_not_found">このつぶやきは見つかりませんでした。</string>
+    <string name="detail_blocked">ブロックしたユーザーの投稿です。</string>
+    <plurals name="duration_minutes">
+        <item quantity="other">%d分後</item>
+    </plurals>
+    <plurals name="duration_hours">
+        <item quantity="other">%d時間後</item>
+    </plurals>
+    <plurals name="duration_days">
+        <item quantity="other">%d日後</item>
+    </plurals>
+    <string name="duration_under_minute">1分以内</string>
+
+    <!-- Settings -->
+    <string name="settings_title">設定</string>
+    <string name="settings_nickname">ニックネーム</string>
+    <string name="settings_blocklist">ブロックリスト</string>
+    <string name="settings_blocklist_empty">ブロックしているユーザーはいません。</string>
+    <string name="blocked_at">%s にブロック</string>
+    <string name="unblock">解除</string>
+    <string name="settings_delete_all">保存データをすべて削除</string>
+    <string name="settings_delete_all_desc">受信したつぶやき・返信・受け取り記録・ブロックリストを削除します。</string>
+    <string name="delete_dialog_title">保存データをすべて削除しますか？</string>
+    <string name="delete_dialog_message">受信したつぶやき、自分の投稿、返信、受け取り記録、ブロックリストがすべて削除されます。ニックネームは残ります。元に戻すことはできません。</string>
+    <string name="delete_confirm">削除</string>
+    <string name="delete_done">保存データをすべて削除しました</string>
+    <string name="settings_version">バージョン %s</string>
+
+    <!-- Notifications -->
+    <string name="channel_status_name">動作状況</string>
+    <string name="channel_status_desc">メッセージを運んでいる間、静かに表示される常駐通知です。</string>
+    <string name="channel_posts_name">新しいつぶやき</string>
+    <string name="channel_posts_desc">すれ違った人からつぶやきが届いたとき、まとめてお知らせします。</string>
+    <string name="channel_replies_name">返信</string>
+    <string name="channel_replies_desc">あなたのつぶやきへの返信です。</string>
+    <string name="channel_spread_name">広がり</string>
+    <string name="channel_spread_desc">あなたのつぶやきが誰かに届いたときや、節目の人数に達したときにお知らせします。</string>
+    <string name="notif_status_title">発信中</string>
+    <string name="notif_status_title_receive_only">受信専用</string>
+    <plurals name="notif_status_nearby">
+        <item quantity="other">近くに%d人</item>
+    </plurals>
+    <string name="notif_status_nobody">近くには誰もいません</string>
+    <string name="notif_status_bt_off">Bluetoothがオフです</string>
+    <plurals name="notif_new_posts">
+        <item quantity="other">新しいつぶやきが%d件届きました</item>
+    </plurals>
+    <string name="notif_new_posts_text">すれ違った人から届きました</string>
+    <string name="notif_reply_title">%sさんから返信</string>
+    <string name="notif_first_ack">あなたのつぶやきが誰かに届きました</string>
+    <plurals name="notif_milestone">
+        <item quantity="other">あなたのつぶやきが%d人に届きました</item>
+    </plurals>
+    <plurals name="notif_spread_multiple">
+        <item quantity="other">%d件のつぶやきが広がっています</item>
+    </plurals>
+    <string name="cd_spread_info">広がりの詳細</string>
+    <string name="settings_exit_app">アプリを終了</string>
+    <string name="exit_dialog_title">アプリを終了しますか？</string>
+    <string name="exit_dialog_message">バックグラウンドでのすれ違い通信と通知を停止し、アプリを完全に終了します。</string>
+    <string name="exit_confirm">終了する</string>
+
+    <!-- User Tag (Anti-impersonation) -->
+    <string name="user_tag_title">ユーザー識別番号</string>
+    <string name="user_tag_desc_mine">あなたの端末固有の番号です。同名のユーザーと区別できます。</string>
+    <string name="user_tag_desc_other">この投稿者の端末固有の番号です。なりすまし防止・識別に使えます。</string>
+    <string name="setup_user_tag_hint">あなたの識別番号: %s\n端末ごとに自動生成され、同じ名前の他人によるなりすましを防ぎます。</string>
+    <string name="settings_user_tag_label">識別番号: %s</string>
+
+    <!-- Hybrid / Wi-Fi Aware -->
+    <string name="status_hybrid">ハイブリッド発信中</string>
+    <string name="status_hybrid_desc">BLE と Wi-Fi Aware (NAN) の両方で通信中</string>
+    <string name="notif_status_title_hybrid">ハイブリッド発信中</string>
+    <string name="perm_wifi_aware">付近のWi-Fiデバイス</string>
+    <string name="perm_wifi_aware_desc">Wi-Fi Aware を使って、より遠くの端末と高速にメッセージを交換します。</string>
+    <string name="settings_transport_title">通信モード</string>
+    <string name="settings_transport_hybrid">ハイブリッド通信 (BLE + Wi-Fi Aware)</string>
+    <string name="settings_transport_ble">BLE通信モード</string>
+    <string name="settings_transport_hybrid_detail">Wi-Fi Awareによる長距離通信（最大100m）と、BLEの省電力アドバタイズを併用しています。</string>
+    <string name="settings_transport_ble_detail">BLEアドバタイズによる近距離省電力メッシュで送受信しています。</string>
+
+    <!-- Collection (QSL Cards) -->
+    <string name="cd_collection">コレクション</string>
+    <string name="collection_title">コレクション</string>
+    <plurals name="collection_count">
+        <item quantity="other">あつめたカード %d枚</item>
+    </plurals>
+    <string name="collection_card_badge" translatable="false">QSL CARD</string>
+    <string name="collection_card_id_label">ID</string>
+    <string name="collection_card_max_hops_label">最大ホップ</string>
+    <string name="collection_card_hop_unit">ホップ</string>
+    <string name="collection_card_stamp_top" translatable="false">MAX</string>
+    <string name="collection_card_stamp_bottom" translatable="false">HOP</string>
+    <string name="collection_empty_title">まだカードはありません</string>
+    <string name="collection_empty_body">すれ違ってつぶやきを受け取ると、\n出会った人のQSLカードが\nここにコレクションされます。</string>
+    <string name="collection_card_cd">%1$s、ID %2$s、最大%3$dホップ</string>
+</resources>

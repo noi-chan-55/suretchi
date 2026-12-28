@@ -1,0 +1,223 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Suretchi</string>
+
+    <!-- Common -->
+    <string name="action_next">Next</string>
+    <string name="action_back">Back</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_save">Save</string>
+    <string name="cd_back">Back</string>
+    <string name="cd_more">More options</string>
+    <string name="cd_settings">Settings</string>
+    <string name="anonymous">Anonymous</string>
+
+    <!-- Setup -->
+    <string name="setup_welcome_chip">Welcome to Suretchi!</string>
+    <string name="setup_welcome_title">Words that travel\nwith people</string>
+    <string name="setup_welcome_body">Surechigai works without the internet. When you pass someone who also has the app, your phones quietly exchange short public posts over Bluetooth.</string>
+    <string name="setup_relay_title">Your phone carries messages</string>
+    <string name="setup_relay_body">This app holds on to messages from people you pass by and carries them along. When you pass the next person, those messages travel on. Nobody knows when a message will arrive—but little by little, it spreads.</string>
+    <string name="setup_public_title">Everything is public</string>
+    <string name="setup_public_body">Posts have no recipient and anyone can read them. You may end up carrying posts you would rather not see; you can block their author at any time. There is no account and no server. Your location is never stored or shared.</string>
+    <string name="setup_permissions_title">Allow access</string>
+    <string name="setup_permissions_body">Bluetooth is needed to find nearby people and exchange messages. No pairing is required.</string>
+    <string name="perm_bluetooth">Nearby devices (Bluetooth)</string>
+    <string name="perm_bluetooth_desc">Find people nearby and exchange posts.</string>
+    <string name="perm_location">Location</string>
+    <string name="perm_location_desc">Android 11 and earlier require this to scan for Bluetooth devices. Your location is never recorded.</string>
+    <string name="perm_notifications">Notifications</string>
+    <string name="perm_notifications_desc">Know when replies arrive or your post reaches someone.</string>
+    <string name="perm_grant">Allow</string>
+    <string name="perm_granted">Allowed</string>
+    <string name="perm_open_settings">Open settings</string>
+    <string name="perm_required_hint">Bluetooth access is required to use this app.</string>
+    <string name="setup_nickname_title">Choose a nickname</string>
+    <string name="setup_nickname_body">This name is shown with your posts. You can change it later.</string>
+    <string name="nickname_label">Nickname</string>
+    <string name="nickname_counter">%1$d/%2$d</string>
+    <string name="setup_start">Start</string>
+
+    <!-- Home -->
+    <plurals name="status_nearby">
+        <item quantity="one">%d person nearby</item>
+        <item quantity="other">%d people nearby</item>
+    </plurals>
+    <string name="status_broadcasting">Broadcasting</string>
+    <string name="status_receive_only">Receive-only</string>
+    <string name="status_bluetooth_off">Bluetooth is off</string>
+    <string name="status_starting">Starting…</string>
+    <string name="status_stopped">Stopped</string>
+    <string name="banner_bluetooth_off">Turn on Bluetooth to pass messages along.</string>
+    <string name="action_enable_bluetooth">Turn on</string>
+    <string name="banner_permission_missing">Bluetooth access has been turned off.</string>
+    <string name="action_fix">Fix</string>
+    <string name="banner_location_off">Turn on location services so Bluetooth scanning can work (Android 11 and earlier).</string>
+    <string name="action_open_settings">Settings</string>
+    <string name="banner_receive_only">This device cannot broadcast. It still exchanges posts when it finds others.</string>
+    <plurals name="new_posts_banner">
+        <item quantity="one">%d new post</item>
+        <item quantity="other">%d new posts</item>
+    </plurals>
+    <string name="home_empty_title">No posts yet</string>
+    <string name="home_empty_body">Posts will arrive as you pass people who use the app. Why not write the first one?</string>
+    <plurals name="card_hops">
+        <item quantity="one">Arrived after %d hop</item>
+        <item quantity="other">Arrived after %d hops</item>
+    </plurals>
+    <plurals name="card_replies">
+        <item quantity="one">%d reply</item>
+        <item quantity="other">%d replies</item>
+    </plurals>
+    <plurals name="card_acks">
+        <item quantity="one">Received by %d</item>
+        <item quantity="other">Received by %d</item>
+    </plurals>
+    <string name="card_mine_spreading">Spreading</string>
+    <string name="card_mine_ended">Relay ended</string>
+    <string name="card_separator" translatable="false">" · "</string>
+    <string name="fab_post">Post</string>
+
+    <!-- Compose -->
+    <string name="compose_title">New post</string>
+    <string name="compose_hint">Say something to whoever you pass by</string>
+    <string name="compose_send">Send</string>
+    <string name="compose_counter">%1$d/%2$d</string>
+    <string name="compose_note">Posts are public and spread from phone to phone. Once sent, they cannot be taken back.</string>
+    <string name="compose_discard_title">Discard this post?</string>
+    <string name="compose_discard_confirm">Discard</string>
+
+    <!-- Detail -->
+    <string name="detail_title">Post</string>
+    <string name="detail_received_at">Arrived on this device: %s</string>
+    <string name="detail_spread_title">How far it has spread</string>
+    <plurals name="detail_ack_count">
+        <item quantity="one">Received by %d or more people</item>
+        <item quantity="other">Received by %d or more people</item>
+    </plurals>
+    <string name="detail_ack_none">Not received by anyone yet</string>
+    <string name="detail_first_arrival">First arrived %s</string>
+    <string name="detail_last_ack">Latest confirmation: %s</string>
+    <string name="detail_relay_active">Spreading until %s</string>
+    <string name="detail_relay_ended">The relay period has ended. You can send it out again.</string>
+    <string name="detail_menu_block">Block the author of this post</string>
+    <string name="block_dialog_title">Block this user?</string>
+    <string name="block_dialog_message">Their posts will no longer be shown.</string>
+    <string name="block_confirm">Block</string>
+    <string name="detail_repost">Send it out again</string>
+    <string name="repost_dialog_title">Send it out again?</string>
+    <string name="repost_dialog_message">The same text will be broadcast as a new post.</string>
+    <string name="repost_done">Sent out again</string>
+    <string name="reply_hint">Write a reply</string>
+    <string name="reply_send">Send reply</string>
+    <plurals name="replies_header">
+        <item quantity="one">%d reply</item>
+        <item quantity="other">%d replies</item>
+    </plurals>
+    <string name="replies_empty">No replies yet</string>
+    <string name="reply_status_pending">Not delivered yet</string>
+    <string name="detail_not_found">This post could not be found.</string>
+    <string name="detail_blocked">This post is from a user you blocked.</string>
+    <plurals name="duration_minutes">
+        <item quantity="one">%d minute after posting</item>
+        <item quantity="other">%d minutes after posting</item>
+    </plurals>
+    <plurals name="duration_hours">
+        <item quantity="one">%d hour after posting</item>
+        <item quantity="other">%d hours after posting</item>
+    </plurals>
+    <plurals name="duration_days">
+        <item quantity="one">%d day after posting</item>
+        <item quantity="other">%d days after posting</item>
+    </plurals>
+    <string name="duration_under_minute">within a minute of posting</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Settings</string>
+    <string name="settings_nickname">Nickname</string>
+    <string name="settings_blocklist">Blocked users</string>
+    <string name="settings_blocklist_empty">You have not blocked anyone.</string>
+    <string name="blocked_at">Blocked on %s</string>
+    <string name="unblock">Unblock</string>
+    <string name="settings_delete_all">Delete all saved data</string>
+    <string name="settings_delete_all_desc">Removes received posts, replies, delivery records and the block list.</string>
+    <string name="delete_dialog_title">Delete all saved data?</string>
+    <string name="delete_dialog_message">All received posts, your posts, replies, delivery records and the block list will be deleted. Your nickname is kept. This cannot be undone.</string>
+    <string name="delete_confirm">Delete</string>
+    <string name="delete_done">All saved data was deleted</string>
+    <string name="settings_version">Version %s</string>
+
+    <!-- Notifications -->
+    <string name="channel_status_name">Running status</string>
+    <string name="channel_status_desc">A quiet, persistent notification while the app passes messages along.</string>
+    <string name="channel_posts_name">New posts</string>
+    <string name="channel_posts_desc">A single summary when posts arrive from people you passed.</string>
+    <string name="channel_replies_name">Replies</string>
+    <string name="channel_replies_desc">Replies to your posts.</string>
+    <string name="channel_spread_name">Reach</string>
+    <string name="channel_spread_desc">When your post reaches someone, and at milestones.</string>
+    <string name="notif_status_title">Broadcasting</string>
+    <string name="notif_status_title_receive_only">Receive-only</string>
+    <plurals name="notif_status_nearby">
+        <item quantity="one">%d person nearby</item>
+        <item quantity="other">%d people nearby</item>
+    </plurals>
+    <string name="notif_status_nobody">Nobody nearby right now</string>
+    <string name="notif_status_bt_off">Bluetooth is off</string>
+    <plurals name="notif_new_posts">
+        <item quantity="one">%d new post arrived</item>
+        <item quantity="other">%d new posts arrived</item>
+    </plurals>
+    <string name="notif_new_posts_text">Delivered by people you passed</string>
+    <string name="notif_reply_title">Reply from %s</string>
+    <string name="notif_first_ack">Your post reached someone</string>
+    <plurals name="notif_milestone">
+        <item quantity="one">Your post reached %d person</item>
+        <item quantity="other">Your post reached %d people</item>
+    </plurals>
+    <plurals name="notif_spread_multiple">
+        <item quantity="one">%d of your posts is spreading</item>
+        <item quantity="other">%d of your posts are spreading</item>
+    </plurals>
+    <string name="cd_spread_info">Spread details</string>
+    <string name="settings_exit_app">Exit app</string>
+    <string name="exit_dialog_title">Exit app?</string>
+    <string name="exit_dialog_message">This will stop background relaying and notifications, and completely close the app.</string>
+    <string name="exit_confirm">Exit</string>
+
+    <!-- User Tag (Anti-impersonation) -->
+    <string name="user_tag_title">User Tag ID</string>
+    <string name="user_tag_desc_mine">Your unique device number. Distinguishes you from other users with the same name.</string>
+    <string name="user_tag_desc_other">This author\'s unique device number. Helps verify identity and prevent impersonation.</string>
+    <string name="setup_user_tag_hint">Your tag ID: %s\nGenerated automatically per device to protect against impersonation.</string>
+    <string name="settings_user_tag_label">Tag ID: %s</string>
+
+    <!-- Hybrid / Wi-Fi Aware -->
+    <string name="status_hybrid">Broadcasting (Hybrid)</string>
+    <string name="status_hybrid_desc">Active with both BLE and Wi-Fi Aware (NAN)</string>
+    <string name="notif_status_title_hybrid">Broadcasting (Hybrid)</string>
+    <string name="perm_wifi_aware">Nearby Wi-Fi devices</string>
+    <string name="perm_wifi_aware_desc">Uses Wi-Fi Aware to exchange posts faster and over longer distances.</string>
+    <string name="settings_transport_title">Mesh Transport</string>
+    <string name="settings_transport_hybrid">Hybrid (BLE + Wi-Fi Aware)</string>
+    <string name="settings_transport_ble">BLE Mesh</string>
+    <string name="settings_transport_hybrid_detail">Combined high-speed Wi-Fi Aware (up to 100m) with BLE low-power discovery.</string>
+    <string name="settings_transport_ble_detail">Relaying posts using BLE advertising and low-power GATT mesh.</string>
+
+    <!-- Collection (QSL Cards) -->
+    <string name="cd_collection">Collection</string>
+    <string name="collection_title">Collection</string>
+    <plurals name="collection_count">
+        <item quantity="one">%d card collected</item>
+        <item quantity="other">%d cards collected</item>
+    </plurals>
+    <string name="collection_card_badge" translatable="false">QSL CARD</string>
+    <string name="collection_card_id_label">ID</string>
+    <string name="collection_card_max_hops_label">Max hops</string>
+    <string name="collection_card_hop_unit">hops</string>
+    <string name="collection_card_stamp_top" translatable="false">MAX</string>
+    <string name="collection_card_stamp_bottom" translatable="false">HOP</string>
+    <string name="collection_empty_title">No cards yet</string>
+    <string name="collection_empty_body">When you pass people and receive\ntheir posts, their QSL cards will\nbe collected here.</string>
+    <string name="collection_card_cd">%1$s, ID %2$s, max %3$d hops</string>
+</resources>

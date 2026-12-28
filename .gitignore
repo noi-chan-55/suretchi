@@ -1,0 +1,49 @@
+# Built application files
+*.apk
+*.aab
+*.ap_
+*.dex
+*.class
+output-metadata.json
+
+# Gradle & Kotlin caches / build outputs
+.gradle/
+.kotlin/
+/build/
+/app/build/
+build/
+!gradle/wrapper/gradle-wrapper.jar
+
+# Local configuration & secrets / credentials
+/local.properties
+*.jks
+*.keystore
+keystore.properties
+*.p12
+*.pfx
+*.pem
+*.key
+google-services.json
+.env
+.env.*
+
+# Native / profiling / captures
+.externalNativeBuild/
+.cxx/
+/captures/
+
+# IDE files
+/.idea/
+*.iml
+*.iws
+*.ipr
+
+# OS / temporary / log files
+.DS_Store
+Thumbs.db
+Desktop.ini
+*.log
+*.tmp
+*.swp
+*.bak
+hs_err_pid*
